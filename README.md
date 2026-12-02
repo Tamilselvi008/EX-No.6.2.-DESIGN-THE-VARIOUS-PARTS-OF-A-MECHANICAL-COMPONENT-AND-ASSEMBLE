@@ -88,7 +88,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 1. Show the components needed for the assembly.
 2. Ground one Side Frame so it stays in place.
 3. Choose **Assemble → Joint** and position the Seat Support between the side frames.
-5. Position the second Side Frame parallel to the first, with the seat/support between them.
+4. Position the second Side Frame parallel to the first, with the seat/support between them.
 <img width="1920" height="1007" alt="Screenshot (555)" src="https://github.com/user-attachments/assets/7ae3ba08-37bd-4be3-ab2e-a58a36632189" />
 
 ### 7. Add the two back rails
@@ -97,12 +97,12 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 2. Draw the sketch normal to that face.
 3. Use **Line** or the rectangle tool to draw two small, closed rectangles across the back support.
 4. Apply the screenshot’s **4 mm** and **6 mm** dimensions. Check the original sketch to confirm which dimension belongs to each rectangle.
-6. Finish the sketch.
+5. Finish the sketch.
 <img width="1920" height="1011" alt="Screenshot (557)" src="https://github.com/user-attachments/assets/9f5db085-5d5e-4c6d-9346-1bc02e257413" />
 
-8. Select both profiles and choose **Extrude**.
-9. Extrude the rails across the gap until they meet the opposite side frame.
-12. Inspect the chair from the front, side, and isometric views. Confirm the rails span the gap and the parts fit together.
+6. Select both profiles and choose **Extrude**.
+7. Extrude the rails across the gap until they meet the opposite side frame.
+8. Inspect the chair from the front, side, and isometric views. Confirm the rails span the gap and the parts fit together.
 
 ### 8. Check and save the assembly
 
@@ -120,7 +120,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 4. Choose the required sheet size, units, and projection standard.
 5. Place a front or side view, then add projected views and an isometric view.
 6. Add dimensions for the side-frame profile, **8 mm** extrusion, **3 mm** fillet, **35 × 7 mm** seat/support sketch, **45 mm** extrusion, and back rails.
-8. Check that the views and dimensions are readable, then save or export the drawing in the required format.
+7. Check that the views and dimensions are readable, then save or export the drawing in the required format.
 
 ## INPUT: 
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
